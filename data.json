@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-11-28T15:02:53Z",
+  "generated_at": "2026-11-29T15:03:59Z",
   "week_label": "S48 · 23 – 29 novembre 2026",
   "attacks": [
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "sector": "Non précisé",
+      "date": "29 Nov 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 …",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "sector": "Finance",
+      "date": "28 Nov 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial a…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "sector": "Non précisé",
+      "date": "28 Nov 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+    },
     {
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "sector": "Non précisé",
@@ -91,36 +121,6 @@
       "desc": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be …",
       "src": "The Hacker News",
       "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
-    },
-    {
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "sector": "Non précisé",
-      "date": "26 Nov 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity ma…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
-    },
-    {
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "sector": "Non précisé",
-      "date": "26 Nov 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer passw…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
-    },
-    {
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "sector": "Non précisé",
-      "date": "26 Nov 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case …",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
     }
   ],
   "vulns": [
