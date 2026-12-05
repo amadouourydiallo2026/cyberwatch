@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-12-04T14:20:28Z",
+  "generated_at": "2026-12-05T15:13:47Z",
   "week_label": "S49 · 30 novembre – 6 décembre 2026",
   "attacks": [
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "sector": "Non précisé",
+      "date": "05 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "sector": "Non précisé",
+      "date": "05 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Vee…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "sector": "Gouvernement",
+      "date": "05 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "sector": "Non précisé",
+      "date": "04 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "sector": "Non précisé",
+      "date": "04 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "sector": "Non précisé",
+      "date": "04 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, …",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "sector": "Non précisé",
+      "date": "04 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the …",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+    },
     {
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "sector": "Non précisé",
@@ -51,79 +121,48 @@
       "desc": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "sector": "Non précisé",
-      "date": "04 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "sector": "Non précisé",
-      "date": "04 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednes…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "sector": "Santé",
-      "date": "04 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
-    },
-    {
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "sector": "Gouvernement",
-      "date": "04 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension f…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "sector": "Non précisé",
-      "date": "03 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-    },
-    {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "sector": "Non précisé",
-      "date": "03 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
-    },
-    {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "sector": "Non précisé",
-      "date": "03 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-139934",
+      "product": "Microsoft Azure API Management (APIM)",
+      "type": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "cvss": 9.8,
+      "published": "2026-12-04",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-07",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "product": "Ping Identity PingIDM",
+      "type": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "cvss": 9.9,
+      "published": "2026-12-02",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-07",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "product": "Ping Identity PingIDM",
+      "type": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "cvss": 8.8,
+      "published": "2026-12-02",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-07",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+    },
     {
       "cve": "CVE-2026-87887",
       "product": "Acronis Acronis Backup",
@@ -344,48 +383,18 @@
       "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
-    },
-    {
-      "cve": "CVE-2026-131914",
-      "product": "Idunno AntiCsrf",
-      "type": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-      "cvss": 9.8,
-      "published": "2026-11-19",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-27",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914"
-    },
-    {
-      "cve": "CVE-2026-132165",
-      "product": "Drupal Core",
-      "type": "Drupal Core Remote Code Execution Vulnerability",
-      "cvss": 9.8,
-      "published": "2026-11-26",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-27",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
-    },
-    {
-      "cve": "CVE-2026-133968",
-      "product": "Project MONAI MONAI Label",
-      "type": "Project MONAI MONAI Label Path Traversal Vulnerability",
-      "cvss": 9.8,
-      "published": "2026-11-20",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-26",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968"
     }
   ],
   "actors": [
+    {
+      "name": "Play",
+      "type": "RaaS / Extorsion",
+      "desc": "[...]",
+      "victims": "2 mention(s) récente(s) — dernier article : 05 Dec 2026",
+      "region": "Non précisé",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "src": "BleepingComputer"
+    },
     {
       "name": "Salt Typhoon",
       "type": "APT / Espionnage",
@@ -397,6 +406,11 @@
     }
   ],
   "threats": [
+    {
+      "title": "Activité soutenue de Play",
+      "desc": "[...]",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+    },
     {
       "title": "Activité soutenue de Salt Typhoon",
       "desc": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related t…",
