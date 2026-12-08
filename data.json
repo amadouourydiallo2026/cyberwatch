@@ -1,7 +1,107 @@
 {
-  "generated_at": "2026-12-07T18:27:08Z",
+  "generated_at": "2026-12-08T17:41:02Z",
   "week_label": "S50 · 7 – 13 décembre 2026",
   "attacks": [
+    {
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "sector": "Non précisé",
+      "date": "08 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "sector": "Non précisé",
+      "date": "08 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting to…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "sector": "Gouvernement",
+      "date": "08 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "sector": "Non précisé",
+      "date": "08 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "sector": "Retail",
+      "date": "08 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "sector": "Non précisé",
+      "date": "08 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "sector": "Gouvernement",
+      "date": "08 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active explo…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "sector": "Non précisé",
+      "date": "07 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "sector": "Non précisé",
+      "date": "07 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "sector": "Énergie",
+      "date": "07 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    },
     {
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "sector": "Non précisé",
@@ -13,117 +113,30 @@
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
     },
     {
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
       "sector": "Non précisé",
       "date": "07 Dec 2026",
       "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how comp…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
-    },
-    {
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "sector": "Non précisé",
-      "date": "07 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
-    },
-    {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "sector": "Énergie",
-      "date": "07 Dec 2026",
-      "actor": "Non attribué",
       "sev": "high",
-      "desc": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
-    },
-    {
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "sector": "Gouvernement",
-      "date": "07 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API creden…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-    },
-    {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "sector": "Non précisé",
-      "date": "07 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "sector": "Gouvernement",
-      "date": "07 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and …",
+      "desc": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to C…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "sector": "Non précisé",
-      "date": "07 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817,…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
-    },
-    {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "sector": "Non précisé",
-      "date": "06 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
-    },
-    {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "sector": "Non précisé",
-      "date": "06 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "sector": "Finance",
-      "date": "06 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "sector": "Gouvernement",
-      "date": "06 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-145693",
+      "product": "Microsoft Exchange Server",
+      "type": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cro",
+      "cvss": 9.3,
+      "published": "2026-12-07",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-10",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
     {
       "cve": "CVE-2026-139934",
       "product": "Microsoft Azure API Management (APIM)",
@@ -370,19 +383,6 @@
       "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323"
-    },
-    {
-      "cve": "CVE-2026-132224",
-      "product": "Optimizely Web Experimentation",
-      "type": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "cvss": 8.7,
-      "published": "2026-11-18",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-27",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
     }
   ],
   "actors": [
