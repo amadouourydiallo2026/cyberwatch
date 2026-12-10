@@ -1,129 +1,207 @@
 {
-  "generated_at": "2026-12-09T19:58:42Z",
+  "generated_at": "2026-12-10T21:58:51Z",
   "week_label": "S50 · 7 – 13 décembre 2026",
   "attacks": [
     {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "sector": "Gouvernement",
-      "date": "09 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point …",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
-    },
-    {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
       "sector": "Non précisé",
-      "date": "09 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
-    },
-    {
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "sector": "Non précisé",
-      "date": "09 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScr…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
-    },
-    {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "sector": "Non précisé",
-      "date": "09 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
-    },
-    {
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "sector": "Non précisé",
-      "date": "09 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
-    },
-    {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "sector": "Non précisé",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applica…",
+      "desc": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "sector": "Non précisé",
-      "date": "09 Dec 2026",
+      "date": "10 Dec 2026",
+      "actor": "ShinyHunters",
+      "sev": "high",
+      "desc": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "sector": "Non précisé",
+      "date": "10 Dec 2026",
       "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 sec…",
+      "sev": "critical",
+      "desc": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
       "sector": "Non précisé",
-      "date": "08 Dec 2026",
+      "date": "10 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "desc": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-…",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
     },
     {
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "sector": "Non précisé",
+      "date": "10 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "sector": "Manufacturing",
-      "date": "08 Dec 2026",
+      "date": "10 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "desc": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
     },
     {
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "sector": "Énergie",
+      "date": "10 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitde…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+    },
+    {
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
       "sector": "Non précisé",
-      "date": "08 Dec 2026",
+      "date": "10 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake C…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+    },
+    {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "sector": "Non précisé",
+      "date": "10 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+      "desc": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "sector": "Non précisé",
-      "date": "08 Dec 2026",
+      "date": "10 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ong…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+      "desc": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe …",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
     },
     {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
       "sector": "Non précisé",
-      "date": "08 Dec 2026",
+      "date": "10 Dec 2026",
       "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to …",
+      "sev": "critical",
+      "desc": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+    },
+    {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "sector": "Non précisé",
+      "date": "10 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 …",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-136858",
+      "product": "JetBrains TeamCity",
+      "type": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "cvss": 9.1,
+      "published": "2026-12-02",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-13",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "product": "Fortinet FortiAnalyzer and FortiManager",
+      "type": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "cvss": 9.8,
+      "published": "2026-12-09",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-13",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "product": "Palo Alto Networks PAN-OS",
+      "type": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "cvss": 7.5,
+      "published": "2026-12-09",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-24",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "product": "Microsoft Windows",
+      "type": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "cvss": 8.1,
+      "published": "2026-12-10",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-13",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "product": "Meta Platforms WhatsApp",
+      "type": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "cvss": 3.5,
+      "published": "2026-11-20",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-23",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "product": "Linux Kernel",
+      "type": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "cvss": 7.8,
+      "published": "2026-06-19",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-12",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+    },
     {
       "cve": "CVE-2026-142748",
       "product": "Microsoft .NET Framework",
@@ -134,7 +212,7 @@
       "poc": "unk",
       "deadline": "2026-12-12",
       "past": false,
-      "note": null,
+      "note": "Utilisée dans des campagnes ransomware",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     },
     {
@@ -167,8 +245,8 @@
       "cve": "CVE-2026-131530",
       "product": "Cisco Secure Email Gateway",
       "type": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated ",
-      "cvss": null,
-      "published": null,
+      "cvss": 6.5,
+      "published": "2026-12-09",
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-12",
@@ -237,7 +315,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-17",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
     },
@@ -305,304 +383,41 @@
       "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-    },
-    {
-      "cve": "CVE-2026-103406",
-      "product": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
-      "type": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router ",
-      "cvss": 9.8,
-      "published": "2026-10-28",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-28",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
-    },
-    {
-      "cve": "CVE-2026-133469",
-      "product": "Vates Xen Orchestra",
-      "type": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-      "cvss": 9.8,
-      "published": "2026-11-23",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-28",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
-    },
-    {
-      "cve": "CVE-2025-41450",
-      "product": "Danfoss AK-SM 800A Series",
-      "type": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "cvss": 8.2,
-      "published": "2025-05-08",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-09",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
-    },
-    {
-      "cve": "CVE-2023-25914",
-      "product": "Danfoss AK-SM 800A Series",
-      "type": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "cvss": 8.8,
-      "published": "2023-08-21",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-28",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914"
-    },
-    {
-      "cve": "CVE-2023-25915",
-      "product": "Danfoss AK-SM 800A Series",
-      "type": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "cvss": 9.9,
-      "published": "2023-08-21",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-28",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915"
-    },
-    {
-      "cve": "CVE-2026-133324",
-      "product": "Mitel MiCollab",
-      "type": "Mitel MiCollab Not Failing Securely Vulnerability",
-      "cvss": 5.3,
-      "published": "2026-11-19",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-28",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324"
     }
   ],
   "actors": [
     {
-      "name": "Play",
+      "name": "ShinyHunters",
       "type": "RaaS / Extorsion",
-      "desc": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-202…",
-      "victims": "1 mention(s) récente(s) — dernier article : 03 Dec 2026",
+      "desc": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…",
+      "victims": "1 mention(s) récente(s) — dernier article : 10 Dec 2026",
       "region": "Non précisé",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "src": "The Hacker News"
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "src": "BleepingComputer"
     }
   ],
   "threats": [
     {
-      "title": "Activité soutenue de Play",
-      "desc": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-202…",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+      "title": "CVE-2026-142748 — Microsoft .NET Framework",
+      "desc": "Microsoft .NET Framework Code Injection Vulnerability — Utilisée dans des campagnes ransomware.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+      "title": "Activité soutenue de ShinyHunters",
+      "desc": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
     }
   ],
   "iocs": [
     {
-      "type": "url",
-      "value": "https://217.60.102.5/sh",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982165/"
-    },
-    {
-      "type": "url",
-      "value": "https://217.60.103.56/sh",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982166/"
-    },
-    {
-      "type": "ip:port",
-      "value": "217.60.102.5:443",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982167/"
-    },
-    {
       "type": "domain",
-      "value": "p.2137gang.st",
-      "malware": "RedTail",
+      "value": "888317.xyz",
+      "malware": "Unknown malware",
       "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
+      "first_seen": "2026-12-10",
+      "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982168/"
-    },
-    {
-      "type": "domain",
-      "value": "p.2137gang.pl",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982169/"
-    },
-    {
-      "type": "domain",
-      "value": "p.2137gang.store",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982172/"
-    },
-    {
-      "type": "domain",
-      "value": "p.2137gang.net",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982170/"
-    },
-    {
-      "type": "domain",
-      "value": "p.2137gang.shop",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982171/"
-    },
-    {
-      "type": "domain",
-      "value": "proxies.identities.network",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982173/"
-    },
-    {
-      "type": "domain",
-      "value": "proxy.identities.network",
-      "malware": "RedTail",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-109618",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982174/"
-    },
-    {
-      "type": "url",
-      "value": "http://212.83.185.19/footerd.png",
-      "malware": "XMRIG",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982215/"
-    },
-    {
-      "type": "url",
-      "value": "http://212.83.185.19/bottom-xe.png",
-      "malware": "XMRIG",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982216/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "9aade612521dab5600f59b0660e19fb8392a42570408673e824f3bbd2532c85b",
-      "malware": "XMRIG",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982220/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "19cd1fe4e501fbdf6e52a7249a7bd375ea3039feed596f56691fb7f353acc23f",
-      "malware": "XMRIG",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982221/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "e15d2363b9e4552250f230c62188cb299ff2570c9ba9589fbc3e190df84768ba",
-      "malware": "XMRIG",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982222/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "c5bd9b66d5535c2dffa253cb6dd665d20208db58793fd176d4773093546f50df",
-      "malware": "XMRIG",
-      "confidence": 100,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982223/"
-    },
-    {
-      "type": "ip:port",
-      "value": "103.194.186.118:19999",
-      "malware": "XMRIG",
-      "confidence": 95,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982213/"
-    },
-    {
-      "type": "ip:port",
-      "value": "212.83.185.19:80",
-      "malware": "XMRIG",
-      "confidence": 95,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982217/"
-    },
-    {
-      "type": "ip:port",
-      "value": "212.83.185.19:443",
-      "malware": "XMRIG",
-      "confidence": 95,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982218/"
-    },
-    {
-      "type": "url",
-      "value": "http://cqzbr8a4.requestrepo.com",
-      "malware": "XMRIG",
-      "confidence": 90,
-      "first_seen": "2026-10-23",
-      "related_cve": "CVE-2026-110447",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/1982219/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2088634/"
     }
   ]
 }
