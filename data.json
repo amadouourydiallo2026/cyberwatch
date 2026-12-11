@@ -1,129 +1,142 @@
 {
-  "generated_at": "2026-12-10T21:58:51Z",
+  "generated_at": "2026-12-11T22:52:44Z",
   "week_label": "S50 · 7 – 13 décembre 2026",
   "attacks": [
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "sector": "Non précisé",
-      "date": "10 Dec 2026",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "sector": "Transport",
+      "date": "11 Dec 2026",
       "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "sector": "Non précisé",
-      "date": "10 Dec 2026",
-      "actor": "ShinyHunters",
       "sev": "high",
-      "desc": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…",
+      "desc": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
     },
     {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "sector": "Gouvernement",
+      "date": "11 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
       "sector": "Non précisé",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "sector": "Non précisé",
+      "date": "11 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ…",
+      "desc": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
     },
     {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
       "sector": "Non précisé",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "sector": "Non précisé",
-      "date": "10 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "sector": "Manufacturing",
-      "date": "10 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
-    },
-    {
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-      "sector": "Énergie",
-      "date": "10 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitde…",
+      "desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CV…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
     },
     {
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
       "sector": "Non précisé",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake C…",
+      "desc": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
     },
     {
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "sector": "Non précisé",
-      "date": "10 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "sector": "Non précisé",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe …",
+      "desc": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
     },
     {
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "sector": "Non précisé",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "desc": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
     },
     {
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
       "sector": "Non précisé",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 …",
+      "desc": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "sector": "Éducation",
+      "date": "11 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yester…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+    },
+    {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "sector": "Non précisé",
+      "date": "11 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "sector": "Finance",
+      "date": "11 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls W…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-140097",
+      "product": "Vite Vite",
+      "type": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "cvss": null,
+      "published": "2026-11-30",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-14",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
     {
       "cve": "CVE-2026-136858",
       "product": "JetBrains TeamCity",
@@ -276,7 +289,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-07",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
     },
@@ -289,7 +302,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-07",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
     },
@@ -302,7 +315,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-07",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
     },
@@ -370,19 +383,6 @@
       "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-    },
-    {
-      "cve": "CVE-2026-136716",
-      "product": "Drupal Core",
-      "type": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "cvss": 9.8,
-      "published": "2026-11-26",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-30",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
     }
   ],
   "actors": [
@@ -409,6 +409,26 @@
     }
   ],
   "iocs": [
+    {
+      "type": "ip:port",
+      "value": "132.243.175.158:5004",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-11",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2089666/"
+    },
+    {
+      "type": "url",
+      "value": "http://132.243.175.158:8008/FinalNimAgent.exe",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-11",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2089667/"
+    },
     {
       "type": "domain",
       "value": "888317.xyz",
