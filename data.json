@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-11T22:52:44Z",
+  "generated_at": "2026-12-12T21:33:57Z",
   "week_label": "S50 · 7 – 13 décembre 2026",
   "attacks": [
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "sector": "Non précisé",
+      "date": "12 Dec 2026",
+      "actor": "Play",
+      "sev": "high",
+      "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "sector": "Non précisé",
+      "date": "12 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "sector": "Non précisé",
+      "date": "12 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "sector": "Non précisé",
+      "date": "12 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    },
     {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "sector": "Transport",
@@ -81,46 +121,6 @@
       "desc": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "sector": "Éducation",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yester…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
-    },
-    {
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "sector": "Finance",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls W…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
     }
   ],
   "vulns": [
@@ -387,12 +387,12 @@
   ],
   "actors": [
     {
-      "name": "ShinyHunters",
+      "name": "Play",
       "type": "RaaS / Extorsion",
-      "desc": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…",
-      "victims": "1 mention(s) récente(s) — dernier article : 10 Dec 2026",
+      "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "victims": "1 mention(s) récente(s) — dernier article : 12 Dec 2026",
       "region": "Non précisé",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "src": "BleepingComputer"
     }
   ],
@@ -403,9 +403,9 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     },
     {
-      "title": "Activité soutenue de ShinyHunters",
-      "desc": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+      "title": "Activité soutenue de Play",
+      "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
     }
   ],
   "iocs": [
@@ -438,6 +438,26 @@
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
       "source_url": "https://threatfox.abuse.ch/ioc/2088634/"
+    },
+    {
+      "type": "ip:port",
+      "value": "103.136.147.182:80",
+      "malware": "Cobalt Strike",
+      "confidence": 75,
+      "first_seen": "2026-12-11",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2090827/"
+    },
+    {
+      "type": "ip:port",
+      "value": "167.86.122.185:80",
+      "malware": "Cobalt Strike",
+      "confidence": 75,
+      "first_seen": "2026-12-11",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2090822/"
     }
   ]
 }
