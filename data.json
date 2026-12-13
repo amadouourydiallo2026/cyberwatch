@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-12T21:33:57Z",
+  "generated_at": "2026-12-13T20:55:21Z",
   "week_label": "S50 · 7 – 13 décembre 2026",
   "attacks": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "sector": "Non précisé",
+      "date": "13 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
       "sector": "Non précisé",
@@ -111,16 +121,6 @@
       "desc": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
     }
   ],
   "vulns": [
@@ -411,53 +411,103 @@
   "iocs": [
     {
       "type": "ip:port",
-      "value": "132.243.175.158:5004",
+      "value": "198.211.100.122:80",
       "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-12-11",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2089666/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2093399/"
     },
     {
       "type": "url",
-      "value": "http://132.243.175.158:8008/FinalNimAgent.exe",
+      "value": "http://198.211.100.122/d.exe",
       "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-12-11",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2089667/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2093400/"
     },
     {
-      "type": "domain",
-      "value": "888317.xyz",
+      "type": "sha256_hash",
+      "value": "5291c6505d50e3d5797084929f250adddcc36f926bbe1bcf56af46c3bdae513c",
       "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-12-10",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2088634/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2093403/"
     },
     {
-      "type": "ip:port",
-      "value": "103.136.147.182:80",
-      "malware": "Cobalt Strike",
-      "confidence": 75,
-      "first_seen": "2026-12-11",
+      "type": "sha256_hash",
+      "value": "32265dba6092b3a07215cf747b4b74b5102c71121dbc517b536d1c8a2dc6e067",
+      "malware": "Unknown malware",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2090827/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2093401/"
     },
     {
-      "type": "ip:port",
-      "value": "167.86.122.185:80",
-      "malware": "Cobalt Strike",
-      "confidence": 75,
-      "first_seen": "2026-12-11",
+      "type": "url",
+      "value": "http://198.211.100.122/mrsx.exe",
+      "malware": "Unknown malware",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2090822/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2093402/"
+    },
+    {
+      "type": "url",
+      "value": "http://198.211.100.122/ps64.exe",
+      "malware": "Unknown malware",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2093404/"
+    },
+    {
+      "type": "sha256_hash",
+      "value": "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d",
+      "malware": "Unknown malware",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2093405/"
+    },
+    {
+      "type": "sha256_hash",
+      "value": "ff8e50436785427fef9aff7c348a7293cbc820a13714d901e057bd7398b555af",
+      "malware": "Unknown malware",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2093407/"
+    },
+    {
+      "type": "url",
+      "value": "http://198.211.100.122/tdrv2.exe",
+      "malware": "Unknown malware",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2093406/"
+    },
+    {
+      "type": "url",
+      "value": "http://198.211.100.122/aspx1",
+      "malware": "Unknown malware",
+      "confidence": 95,
+      "first_seen": "2026-12-13",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2093408/"
     }
   ]
 }
