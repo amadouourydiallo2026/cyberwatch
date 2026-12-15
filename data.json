@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-13T20:55:21Z",
-  "week_label": "S50 · 7 – 13 décembre 2026",
+  "generated_at": "2026-12-15T00:30:52Z",
+  "week_label": "S51 · 14 – 20 décembre 2026",
   "attacks": [
+    {
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+    },
+    {
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    },
+    {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Akira",
+      "sev": "critical",
+      "desc": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    },
+    {
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detec…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
+    },
+    {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" …",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+    },
+    {
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "sector": "Non précisé",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Ser…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "sector": "Manufacturing",
+      "date": "14 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+    },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "sector": "Non précisé",
@@ -31,96 +121,6 @@
       "desc": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv…",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
-    },
-    {
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "sector": "Non précisé",
-      "date": "12 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "sector": "Non précisé",
-      "date": "12 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-    },
-    {
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "sector": "Transport",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "sector": "Gouvernement",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CV…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "sector": "Non précisé",
-      "date": "11 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
     }
   ],
   "vulns": [
@@ -128,7 +128,7 @@
       "cve": "CVE-2026-140097",
       "product": "Vite Vite",
       "type": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "cvss": null,
+      "cvss": 9.8,
       "published": "2026-11-30",
       "exploit": true,
       "poc": "unk",
@@ -276,7 +276,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-10",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     },
@@ -387,6 +387,15 @@
   ],
   "actors": [
     {
+      "name": "Akira",
+      "type": "RaaS / Extorsion",
+      "desc": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
+      "victims": "1 mention(s) récente(s) — dernier article : 14 Dec 2026",
+      "region": "Non précisé",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "src": "BleepingComputer"
+    },
+    {
       "name": "Play",
       "type": "RaaS / Extorsion",
       "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
@@ -403,12 +412,97 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     },
     {
+      "title": "Activité soutenue de Akira",
+      "desc": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    },
+    {
       "title": "Activité soutenue de Play",
       "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
     }
   ],
   "iocs": [
+    {
+      "type": "sha256_hash",
+      "value": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
+      "malware": "Unknown Loader",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-105519",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2094756/"
+    },
+    {
+      "type": "ip:port",
+      "value": "194.165.16.156:9471",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2096868/"
+    },
+    {
+      "type": "sha256_hash",
+      "value": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
+      "malware": "Unknown Loader",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2094756/"
+    },
+    {
+      "type": "sha256_hash",
+      "value": "fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349",
+      "malware": "xmrig",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2094757/"
+    },
+    {
+      "type": "ip:port",
+      "value": "141.5.106.191:8080",
+      "malware": "xmrig",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2094758/"
+    },
+    {
+      "type": "ip:port",
+      "value": "104.167.241.131:8081",
+      "malware": "xmrig",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2094759/"
+    },
+    {
+      "type": "ip:port",
+      "value": "47.84.15.227:80",
+      "malware": "xmrig",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2094760/"
+    },
+    {
+      "type": "ip:port",
+      "value": "210.91.119.144:80",
+      "malware": "xmrig",
+      "confidence": 100,
+      "first_seen": "2026-12-14",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2094761/"
+    },
     {
       "type": "ip:port",
       "value": "198.211.100.122:80",
@@ -438,76 +532,6 @@
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
       "source_url": "https://threatfox.abuse.ch/ioc/2093403/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "32265dba6092b3a07215cf747b4b74b5102c71121dbc517b536d1c8a2dc6e067",
-      "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093401/"
-    },
-    {
-      "type": "url",
-      "value": "http://198.211.100.122/mrsx.exe",
-      "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093402/"
-    },
-    {
-      "type": "url",
-      "value": "http://198.211.100.122/ps64.exe",
-      "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093404/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d",
-      "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093405/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "ff8e50436785427fef9aff7c348a7293cbc820a13714d901e057bd7398b555af",
-      "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093407/"
-    },
-    {
-      "type": "url",
-      "value": "http://198.211.100.122/tdrv2.exe",
-      "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093406/"
-    },
-    {
-      "type": "url",
-      "value": "http://198.211.100.122/aspx1",
-      "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093408/"
     }
   ]
 }
