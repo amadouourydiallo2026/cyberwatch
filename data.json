@@ -1,7 +1,107 @@
 {
-  "generated_at": "2026-12-15T00:30:52Z",
+  "generated_at": "2026-12-16T01:55:25Z",
   "week_label": "S51 · 14 – 20 décembre 2026",
   "attacks": [
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "sector": "Retail",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+    },
+    {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "sector": "Non précisé",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "sector": "Non précisé",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant …",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "sector": "Non précisé",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "sector": "Non précisé",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organ…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
+    },
+    {
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "sector": "Retail",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    },
+    {
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "sector": "Finance",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your ris…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+    },
+    {
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "sector": "Non précisé",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-14274…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    },
+    {
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "sector": "Non précisé",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "sector": "Retail",
+      "date": "15 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+    },
     {
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "sector": "Non précisé",
@@ -21,109 +121,35 @@
       "desc": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-    },
-    {
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Akira",
-      "sev": "critical",
-      "desc": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-    },
-    {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detec…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
-    },
-    {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-    },
-    {
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" …",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
-    },
-    {
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-    },
-    {
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Ser…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
-    },
-    {
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "sector": "Manufacturing",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
-    },
-    {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "sector": "Non précisé",
-      "date": "13 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-    },
-    {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "sector": "Non précisé",
-      "date": "12 Dec 2026",
-      "actor": "Play",
-      "sev": "high",
-      "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
-    },
-    {
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "sector": "Non précisé",
-      "date": "12 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-142119",
+      "product": "ONLYOFFICE Workspace",
+      "type": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "cvss": 9.8,
+      "published": "2026-12-07",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-18",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "product": "Broadcom VMware vCenter Server",
+      "type": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "cvss": 9.8,
+      "published": "2026-11-26",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-18",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    },
     {
       "cve": "CVE-2026-140097",
       "product": "Vite Vite",
@@ -198,7 +224,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-23",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
     },
@@ -211,7 +237,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-12",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
     },
@@ -224,7 +250,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-12",
-      "past": false,
+      "past": true,
       "note": "Utilisée dans des campagnes ransomware",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     },
@@ -237,7 +263,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-12",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
     },
@@ -250,7 +276,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-23",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
     },
@@ -263,7 +289,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-12",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
     },
@@ -357,32 +383,6 @@
       "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-    },
-    {
-      "cve": "CVE-2026-120705",
-      "product": "OSGeo GeoServer",
-      "type": "OSGeo GeoServer XML Injection Vulnerability",
-      "cvss": 8.6,
-      "published": "2026-11-30",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-30",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-    },
-    {
-      "cve": "CVE-2026-129243",
-      "product": "OSGeo GeoServer",
-      "type": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "cvss": 8.6,
-      "published": "2026-11-30",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-11-30",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
     }
   ],
   "actors": [
@@ -393,15 +393,6 @@
       "victims": "1 mention(s) récente(s) — dernier article : 14 Dec 2026",
       "region": "Non précisé",
       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "src": "BleepingComputer"
-    },
-    {
-      "name": "Play",
-      "type": "RaaS / Extorsion",
-      "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "victims": "1 mention(s) récente(s) — dernier article : 12 Dec 2026",
-      "region": "Non précisé",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "src": "BleepingComputer"
     }
   ],
@@ -415,14 +406,19 @@
       "title": "Activité soutenue de Akira",
       "desc": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-    },
-    {
-      "title": "Activité soutenue de Play",
-      "desc": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
     }
   ],
   "iocs": [
+    {
+      "type": "sha256_hash",
+      "value": "68c712694b1f394cb2915e43977bb324b636d72a32705e42061a5f02d9fd6f5e",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-140097",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097501/"
+    },
     {
       "type": "sha256_hash",
       "value": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
@@ -435,103 +431,123 @@
     },
     {
       "type": "ip:port",
-      "value": "194.165.16.156:9471",
+      "value": "77.239.124.16:29527",
       "malware": "Unknown malware",
       "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2096868/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
-      "malware": "Unknown Loader",
-      "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2094756/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "fb603f9e5a3031e03a857e80e410dd78eac34bc43cb0005db73d61b860a1d349",
-      "malware": "xmrig",
-      "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2094757/"
-    },
-    {
-      "type": "ip:port",
-      "value": "141.5.106.191:8080",
-      "malware": "xmrig",
-      "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2094758/"
-    },
-    {
-      "type": "ip:port",
-      "value": "104.167.241.131:8081",
-      "malware": "xmrig",
-      "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2094759/"
-    },
-    {
-      "type": "ip:port",
-      "value": "47.84.15.227:80",
-      "malware": "xmrig",
-      "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2094760/"
-    },
-    {
-      "type": "ip:port",
-      "value": "210.91.119.144:80",
-      "malware": "xmrig",
-      "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2094761/"
-    },
-    {
-      "type": "ip:port",
-      "value": "198.211.100.122:80",
-      "malware": "Unknown malware",
-      "confidence": 95,
       "first_seen": "2026-12-13",
+      "related_cve": "CVE-2026-142119",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2092917/"
+    },
+    {
+      "type": "domain",
+      "value": "centeroxx.duckdns.org",
+      "malware": "Unknown malware",
+      "confidence": 100,
+      "first_seen": "2026-12-13",
+      "related_cve": "CVE-2026-142119",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2092934/"
+    },
+    {
+      "type": "ip:port",
+      "value": "77.239.124.139:6488",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093399/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2097618/"
+    },
+    {
+      "type": "ip:port",
+      "value": "77.239.124.139:6477",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097619/"
     },
     {
       "type": "url",
-      "value": "http://198.211.100.122/d.exe",
+      "value": "http://160.30.136.196:8080/chain.ps1",
       "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093400/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2097622/"
     },
     {
-      "type": "sha256_hash",
-      "value": "5291c6505d50e3d5797084929f250adddcc36f926bbe1bcf56af46c3bdae513c",
+      "type": "url",
+      "value": "http://156.246.93.111/install.ps1",
       "malware": "Unknown malware",
-      "confidence": 95,
-      "first_seen": "2026-12-13",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2093403/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2097620/"
+    },
+    {
+      "type": "url",
+      "value": "http://156.246.93.111:8081/install.ps1",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097621/"
+    },
+    {
+      "type": "url",
+      "value": "https://relay.coral-86.eu.org/nc.ps1",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097625/"
+    },
+    {
+      "type": "url",
+      "value": "http://160.30.136.196:8080/gp.exe",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097623/"
+    },
+    {
+      "type": "url",
+      "value": "https://alphaprod.s3.amazonaws.com/AWS/100__destined_for_your_love_936022961/Chrome-2.exe",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097624/"
+    },
+    {
+      "type": "url",
+      "value": "https://nemesis-relay.coral-86-2.workers.dev/nc.ps1",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097626/"
+    },
+    {
+      "type": "ip:port",
+      "value": "194.165.16.156:9033",
+      "malware": "Unknown malware",
+      "confidence": 90,
+      "first_seen": "2026-12-15",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2097627/"
     }
   ]
 }
