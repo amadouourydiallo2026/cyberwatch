@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-12-16T01:55:25Z",
+  "generated_at": "2026-12-16T16:43:10Z",
   "week_label": "S51 · 14 – 20 décembre 2026",
   "attacks": [
+    {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "sector": "Gouvernement",
+      "date": "16 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and …",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "sector": "Non précisé",
+      "date": "16 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligenc…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
+    },
+    {
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "sector": "Non précisé",
+      "date": "16 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "sector": "Non précisé",
+      "date": "16 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS scor…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    },
+    {
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "sector": "Non précisé",
+      "date": "16 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    },
+    {
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "sector": "Gouvernement",
+      "date": "16 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+    },
+    {
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "sector": "Finance",
+      "date": "16 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    },
     {
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
       "sector": "Retail",
@@ -51,76 +121,6 @@
       "desc": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organ…",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
-    },
-    {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "sector": "Retail",
-      "date": "15 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "sector": "Finance",
-      "date": "15 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your ris…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "sector": "Non précisé",
-      "date": "15 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-14274…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
-    },
-    {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "sector": "Non précisé",
-      "date": "15 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
-    },
-    {
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "sector": "Retail",
-      "date": "15 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
-    },
-    {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
-    },
-    {
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "sector": "Non précisé",
-      "date": "14 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
     }
   ],
   "vulns": [
@@ -389,11 +389,11 @@
     {
       "name": "Akira",
       "type": "RaaS / Extorsion",
-      "desc": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
+      "desc": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million…",
       "victims": "1 mention(s) récente(s) — dernier article : 14 Dec 2026",
       "region": "Non précisé",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "src": "BleepingComputer"
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "src": "The Hacker News"
     }
   ],
   "threats": [
@@ -404,11 +404,101 @@
     },
     {
       "title": "Activité soutenue de Akira",
-      "desc": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+      "desc": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million…",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
     }
   ],
   "iocs": [
+    {
+      "type": "url",
+      "value": "http://91.197.98.188:9047/download/http.exe",
+      "malware": "Unknown Loader",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2100312/"
+    },
+    {
+      "type": "sha256_hash",
+      "value": "998e132e59e1aab66ab86c403162f81f6196e9d8f3b6b7fdd51169b50af2a5ad",
+      "malware": "Unknown Loader",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2100313/"
+    },
+    {
+      "type": "url",
+      "value": "https://212.129.4.209/c2.ashx",
+      "malware": "Unknown RAT",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2099891/"
+    },
+    {
+      "type": "ip:port",
+      "value": "146.88.26.87:80",
+      "malware": "Unknown RAT",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2099892/"
+    },
+    {
+      "type": "url",
+      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=boot.ps1.txt",
+      "malware": "Unknown Loader",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2099893/"
+    },
+    {
+      "type": "url",
+      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=p10t.ps1.txt",
+      "malware": "Unknown RAT",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2099894/"
+    },
+    {
+      "type": "url",
+      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=p13_sys.ps1.txt",
+      "malware": "Unknown RAT",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2099895/"
+    },
+    {
+      "type": "url",
+      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=wscan3.b64.txt",
+      "malware": "Unknown Loader",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2099896/"
+    },
+    {
+      "type": "url",
+      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=c2node.ashx.txt",
+      "malware": "Unknown RAT",
+      "confidence": 100,
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-142748",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2099897/"
+    },
     {
       "type": "sha256_hash",
       "value": "68c712694b1f394cb2915e43977bb324b636d72a32705e42061a5f02d9fd6f5e",
@@ -450,104 +540,24 @@
       "source_url": "https://threatfox.abuse.ch/ioc/2092934/"
     },
     {
-      "type": "ip:port",
-      "value": "77.239.124.139:6488",
-      "malware": "Unknown malware",
+      "type": "url",
+      "value": "http://94.183.208.26:443/a/",
+      "malware": "Unknown Stealer",
       "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
+      "first_seen": "2026-12-16",
+      "related_cve": "CVE-2026-140097",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097618/"
-    },
-    {
-      "type": "ip:port",
-      "value": "77.239.124.139:6477",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097619/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2099563/"
     },
     {
       "type": "url",
-      "value": "http://160.30.136.196:8080/chain.ps1",
-      "malware": "Unknown malware",
+      "value": "http://160.119.71.127/bins/win.exe",
+      "malware": "Unknown Loader",
       "confidence": 90,
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
       "related_cve": "CVE-2026-142748",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097622/"
-    },
-    {
-      "type": "url",
-      "value": "http://156.246.93.111/install.ps1",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097620/"
-    },
-    {
-      "type": "url",
-      "value": "http://156.246.93.111:8081/install.ps1",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097621/"
-    },
-    {
-      "type": "url",
-      "value": "https://relay.coral-86.eu.org/nc.ps1",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097625/"
-    },
-    {
-      "type": "url",
-      "value": "http://160.30.136.196:8080/gp.exe",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097623/"
-    },
-    {
-      "type": "url",
-      "value": "https://alphaprod.s3.amazonaws.com/AWS/100__destined_for_your_love_936022961/Chrome-2.exe",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097624/"
-    },
-    {
-      "type": "url",
-      "value": "https://nemesis-relay.coral-86-2.workers.dev/nc.ps1",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097626/"
-    },
-    {
-      "type": "ip:port",
-      "value": "194.165.16.156:9033",
-      "malware": "Unknown malware",
-      "confidence": 90,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097627/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2099561/"
     }
   ]
 }
