@@ -1,129 +1,168 @@
 {
-  "generated_at": "2026-12-17T12:22:44Z",
+  "generated_at": "2026-12-18T12:00:25Z",
   "week_label": "S51 · 14 – 20 décembre 2026",
   "attacks": [
     {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
       "sector": "Non précisé",
-      "date": "17 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "sector": "Non précisé",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+      "desc": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
     },
     {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "sector": "Non précisé",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
       "sector": "Gouvernement",
-      "date": "17 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "sector": "Gouvernement",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar…",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     },
     {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "title": "1Password links November security breach to fake job interview",
       "sector": "Non précisé",
-      "date": "17 Dec 2026",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "sector": "Non précisé",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "sector": "Non précisé",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalatio…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "sector": "Non précisé",
+      "date": "18 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont…",
+      "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
     },
     {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "sector": "Non précisé",
-      "date": "16 Dec 2026",
+      "date": "18 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to exe…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
     },
     {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "sector": "Non précisé",
-      "date": "16 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
-    },
-    {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "sector": "Non précisé",
-      "date": "16 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-    },
-    {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "sector": "Non précisé",
-      "date": "16 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
-    },
-    {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "sector": "Non précisé",
-      "date": "16 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-    },
-    {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "sector": "Non précisé",
-      "date": "16 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
       "sector": "Non précisé",
       "date": "17 Dec 2026",
       "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "sector": "Non précisé",
+      "date": "17 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "sector": "Finance",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
       "sev": "critical",
-      "desc": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc…",
+      "desc": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "sector": "Non précisé",
+      "date": "17 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comp…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-151754",
+      "product": "Barracuda Networks Email Security Gateway (ESG)",
+      "type": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "cvss": 9.8,
+      "published": "2026-12-16",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-20",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "product": "Drupal Core",
+      "type": "Drupal Core Missing Authorization Vulnerability",
+      "cvss": 5.3,
+      "published": "2026-12-17",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-20",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "product": "Ping Identity PingAM",
+      "type": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "cvss": null,
+      "published": "2026-12-17",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-20",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
     {
       "cve": "CVE-2022-32793",
       "product": "Apple Multiple Products",
@@ -344,56 +383,17 @@
       "past": false,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
-    },
-    {
-      "cve": "CVE-2023-45648",
-      "product": "Apache Tomcat",
-      "type": "Apache Tomcat Improper Input Validation Vulnerability",
-      "cvss": 5.3,
-      "published": "2023-10-10",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
-    },
-    {
-      "cve": "CVE-2022-0342",
-      "product": "Zyxel Multiple Firewalls",
-      "type": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "cvss": 9.8,
-      "published": "2022-03-28",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
-    },
-    {
-      "cve": "CVE-2026-142383",
-      "product": "Fortinet FortiWeb",
-      "type": "Fortinet FortiWeb Path Traversal Vulnerability",
-      "cvss": 9.8,
-      "published": "2026-12-09",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
     }
   ],
   "actors": [
     {
       "name": "Play",
       "type": "RaaS / Extorsion",
-      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps…",
-      "victims": "1 mention(s) récente(s) — dernier article : 16 Dec 2026",
+      "desc": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "victims": "1 mention(s) récente(s) — dernier article : 17 Dec 2026",
       "region": "Non précisé",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "src": "The Hacker News"
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "src": "BleepingComputer"
     },
     {
       "name": "Akira",
@@ -408,8 +408,8 @@
   "threats": [
     {
       "title": "Activité soutenue de Play",
-      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps…",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+      "desc": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
     },
     {
       "title": "Activité soutenue de Akira",
