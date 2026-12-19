@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-18T12:00:25Z",
+  "generated_at": "2026-12-19T11:30:50Z",
   "week_label": "S51 · 14 – 20 décembre 2026",
   "attacks": [
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "sector": "Gouvernement",
+      "date": "19 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "sector": "Santé",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "sector": "Énergie",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "sector": "Non précisé",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "sector": "Manufacturing",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "sector": "Non précisé",
+      "date": "18 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is …",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    },
     {
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
       "sector": "Non précisé",
@@ -53,16 +113,6 @@
       "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
     },
     {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "sector": "Non précisé",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalatio…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
-    },
-    {
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
       "sector": "Non précisé",
       "date": "18 Dec 2026",
@@ -71,59 +121,139 @@
       "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C…",
       "src": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "sector": "Non précisé",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to exe…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "sector": "Non précisé",
-      "date": "17 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "sector": "Non précisé",
-      "date": "17 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-    },
-    {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "sector": "Finance",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
-    },
-    {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "sector": "Non précisé",
-      "date": "17 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comp…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-152070",
+      "product": "Acronis Acronis Backup",
+      "type": "Acronis Backup Improper Authorization Vulnerability",
+      "cvss": 8.8,
+      "published": "2026-12-17",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2027-01-01",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "product": "Acronis Acronis Backup",
+      "type": "Acronis Backup OS Command Injection Vulnerability",
+      "cvss": 8.8,
+      "published": "2026-12-17",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2027-01-01",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "product": "Mitel MiCollab",
+      "type": "Mitel MiCollab OS Command Injection Vulnerability",
+      "cvss": 9.0,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "product": "Mitel MiCollab",
+      "type": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "cvss": 6.5,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "product": "Mitel MiCollab and MiVoice",
+      "type": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "cvss": 9.9,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "product": "Mitel MiCollab",
+      "type": "Mitel MiCollab OS Command Injection Vulnerability",
+      "cvss": 7.2,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "product": "Mitel MiCollab",
+      "type": "Mitel MiCollab SQL Injection Vulnerability",
+      "cvss": 7.2,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "product": "Mitel MiCollab",
+      "type": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "cvss": 7.8,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "product": "Mitel MiCollab",
+      "type": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "cvss": 8.1,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "product": "Mitel MiCollab",
+      "type": "Mitel MiCollab OS Command Injection Vulnerability",
+      "cvss": 8.8,
+      "published": "2026-12-18",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-21",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    },
     {
       "cve": "CVE-2026-151754",
       "product": "Barracuda Networks Email Security Gateway (ESG)",
@@ -154,7 +284,7 @@
       "cve": "CVE-2026-133146",
       "product": "Ping Identity PingAM",
       "type": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "cvss": null,
+      "cvss": 9.8,
       "published": "2026-12-17",
       "exploit": true,
       "poc": "unk",
@@ -253,136 +383,6 @@
       "past": false,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
-    },
-    {
-      "cve": "CVE-2026-58073",
-      "product": "Veeam Service Provider Console",
-      "type": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vu",
-      "cvss": 9.8,
-      "published": "2026-08-04",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
-    },
-    {
-      "cve": "CVE-2026-41225",
-      "product": "F5 BIG-IP",
-      "type": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "cvss": 9.1,
-      "published": "2026-05-13",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
-    },
-    {
-      "cve": "CVE-2025-54249",
-      "product": "Adobe Experience Manager",
-      "type": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "cvss": 6.5,
-      "published": "2025-09-09",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-30",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
-    },
-    {
-      "cve": "CVE-2025-4576",
-      "product": "Liferay Portal and DXP",
-      "type": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "cvss": 6.1,
-      "published": "2025-08-08",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
-    },
-    {
-      "cve": "CVE-2025-4123",
-      "product": "Grafana Grafana",
-      "type": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "cvss": 7.6,
-      "published": "2025-05-22",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-30",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
-    },
-    {
-      "cve": "CVE-2025-4388",
-      "product": "Liferay Portal and DXP",
-      "type": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "cvss": 6.1,
-      "published": "2025-05-06",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
-    },
-    {
-      "cve": "CVE-2025-46337",
-      "product": "ADOdb ADOdb",
-      "type": "ADOdb SQL Injection Vulnerability",
-      "cvss": 10.0,
-      "published": "2025-05-01",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
-    },
-    {
-      "cve": "CVE-2024-38474",
-      "product": "Apache HTTP Server",
-      "type": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "cvss": 9.8,
-      "published": "2024-07-01",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
-    },
-    {
-      "cve": "CVE-2024-25608",
-      "product": "Liferay Portal and DXP",
-      "type": "Liferay Portal and DXP Open Redirect Vulnerability",
-      "cvss": 6.1,
-      "published": "2024-02-20",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-30",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
-    },
-    {
-      "cve": "CVE-2024-37152",
-      "product": "Argo Project Argo CD",
-      "type": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "cvss": 5.3,
-      "published": "2024-06-06",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
     }
   ],
   "actors": [
@@ -394,15 +394,6 @@
       "region": "Non précisé",
       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
       "src": "BleepingComputer"
-    },
-    {
-      "name": "Akira",
-      "type": "RaaS / Extorsion",
-      "desc": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million…",
-      "victims": "1 mention(s) récente(s) — dernier article : 14 Dec 2026",
-      "region": "Non précisé",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "src": "The Hacker News"
     }
   ],
   "threats": [
@@ -410,11 +401,6 @@
       "title": "Activité soutenue de Play",
       "desc": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-    },
-    {
-      "title": "Activité soutenue de Akira",
-      "desc": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million…",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
     }
   ],
   "iocs": [
