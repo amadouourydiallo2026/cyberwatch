@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-19T11:30:50Z",
+  "generated_at": "2026-12-20T11:40:05Z",
   "week_label": "S51 · 14 – 20 décembre 2026",
   "attacks": [
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "sector": "Non précisé",
+      "date": "19 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    },
     {
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
       "sector": "Gouvernement",
@@ -111,16 +121,6 @@
       "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw…",
       "src": "The Hacker News",
       "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "sector": "Non précisé",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
     }
   ],
   "vulns": [
