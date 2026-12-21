@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-20T11:40:05Z",
-  "week_label": "S51 · 14 – 20 décembre 2026",
+  "generated_at": "2026-12-21T14:14:12Z",
+  "week_label": "S52 · 21 – 27 décembre 2026",
   "attacks": [
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "sector": "Non précisé",
+      "date": "21 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account…",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "sector": "Transport",
+      "date": "21 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "sector": "Non précisé",
+      "date": "20 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or …",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "sector": "Énergie",
+      "date": "20 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    },
     {
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "sector": "Non précisé",
@@ -81,46 +121,6 @@
       "desc": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "sector": "Non précisé",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "sector": "Gouvernement",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "sector": "Non précisé",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "sector": "Non précisé",
-      "date": "18 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
     }
   ],
   "vulns": [
@@ -389,18 +389,18 @@
     {
       "name": "Play",
       "type": "RaaS / Extorsion",
-      "desc": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "victims": "1 mention(s) récente(s) — dernier article : 17 Dec 2026",
+      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps…",
+      "victims": "1 mention(s) récente(s) — dernier article : 16 Dec 2026",
       "region": "Non précisé",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "src": "BleepingComputer"
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "src": "The Hacker News"
     }
   ],
   "threats": [
     {
       "title": "Activité soutenue de Play",
-      "desc": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps…",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
     }
   ],
   "iocs": [
