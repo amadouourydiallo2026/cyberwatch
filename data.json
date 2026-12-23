@@ -1,129 +1,155 @@
 {
-  "generated_at": "2026-12-22T13:30:37Z",
+  "generated_at": "2026-12-23T13:07:01Z",
   "week_label": "S52 · 21 – 27 décembre 2026",
   "attacks": [
     {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the …",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    },
+    {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    },
+    {
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "sector": "Finance",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "sector": "Finance",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "sector": "Finance",
+      "date": "22 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "sector": "Non précisé",
       "date": "22 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "desc": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
       "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
     },
     {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "sector": "Non précisé",
       "date": "22 Dec 2026",
       "actor": "Non attribué",
       "sev": "critical",
-      "desc": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-    },
-    {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "sector": "Non précisé",
-      "date": "22 Dec 2026",
-      "actor": "ShinyHunters",
-      "sev": "high",
-      "desc": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "sector": "Non précisé",
-      "date": "22 Dec 2026",
-      "actor": "ShinyHunters",
-      "sev": "medium",
-      "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
+      "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
     },
     {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "sector": "Non précisé",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "sector": "Finance",
       "date": "22 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts …",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "sector": "Non précisé",
-      "date": "22 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "medium",
-      "desc": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken ou…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
-    },
-    {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "sector": "Non précisé",
-      "date": "21 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-    },
-    {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "sector": "Non précisé",
-      "date": "22 Dec 2026",
-      "actor": "ShinyHunters",
-      "sev": "medium",
-      "desc": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named …",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "sector": "Non précisé",
-      "date": "21 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian securit…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+      "desc": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
     },
     {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "sector": "Non précisé",
-      "date": "21 Dec 2026",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "sector": "Énergie",
+      "date": "22 Dec 2026",
       "actor": "Non attribué",
       "sev": "high",
-      "desc": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "sector": "Non précisé",
-      "date": "21 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassu…",
+      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX…",
       "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
-    },
-    {
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "sector": "Non précisé",
-      "date": "21 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account…",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-138442",
+      "product": "ServiceNow ServiceNow AI Platform",
+      "type": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "cvss": 10.0,
+      "published": "2026-12-17",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-25",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "product": "Apple iOS and iPadOS",
+      "type": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "cvss": 7.0,
+      "published": "2026-12-21",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-25",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
     {
       "cve": "CVE-2026-152070",
       "product": "Acronis Acronis Backup",
@@ -302,7 +328,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-19",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
     },
@@ -315,7 +341,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-19",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     },
@@ -328,7 +354,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-30",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
     },
@@ -341,7 +367,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-19",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
     },
@@ -354,35 +380,9 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-19",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
-    },
-    {
-      "cve": "CVE-2026-86934",
-      "product": "Claris FileMaker Server",
-      "type": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "cvss": 9.1,
-      "published": "2026-09-23",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
-    },
-    {
-      "cve": "CVE-2026-58072",
-      "product": "Veeam Service Provider Console",
-      "type": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "cvss": 9.9,
-      "published": "2026-08-04",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": false,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
     }
   ],
   "actors": [
@@ -394,15 +394,6 @@
       "region": "Non précisé",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
       "src": "BleepingComputer"
-    },
-    {
-      "name": "Play",
-      "type": "RaaS / Extorsion",
-      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps…",
-      "victims": "1 mention(s) récente(s) — dernier article : 16 Dec 2026",
-      "region": "Non précisé",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "src": "The Hacker News"
     }
   ],
   "threats": [
@@ -410,11 +401,6 @@
       "title": "Activité soutenue de ShinyHunters",
       "desc": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-    },
-    {
-      "title": "Activité soutenue de Play",
-      "desc": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps…",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
     }
   ],
   "iocs": [
