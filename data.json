@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-23T13:07:01Z",
+  "generated_at": "2026-12-24T13:16:02Z",
   "week_label": "S52 · 21 – 27 décembre 2026",
   "attacks": [
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "sector": "Technologie",
+      "date": "24 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "sector": "Gouvernement",
+      "date": "24 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "sector": "Gouvernement",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+    },
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    },
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "sector": "Non précisé",
+      "date": "23 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    },
     {
       "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
       "sector": "Non précisé",
@@ -31,99 +121,61 @@
       "desc": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
-    },
-    {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "sector": "Finance",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "sector": "Finance",
-      "date": "22 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
-    },
-    {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "sector": "Non précisé",
-      "date": "22 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "sector": "Non précisé",
-      "date": "22 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "critical",
-      "desc": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "sector": "Finance",
-      "date": "22 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "sector": "Énergie",
-      "date": "22 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
     }
   ],
   "vulns": [
+    {
+      "cve": "CVE-2026-156442",
+      "product": "Quantum CatDV",
+      "type": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vu",
+      "cvss": 7.7,
+      "published": "2026-12-21",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-26",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "product": "Quantum CatDV",
+      "type": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "cvss": 9.1,
+      "published": "2026-12-21",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-26",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "product": "Six Apart Movable Type",
+      "type": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "cvss": 9.8,
+      "published": "2026-12-01",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-26",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "product": "Six Apart Movable Type",
+      "type": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "cvss": 7.5,
+      "published": "2026-12-23",
+      "exploit": true,
+      "poc": "unk",
+      "deadline": "2026-12-26",
+      "past": false,
+      "note": null,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
     {
       "cve": "CVE-2026-138442",
       "product": "ServiceNow ServiceNow AI Platform",
@@ -154,8 +206,8 @@
       "cve": "CVE-2026-152070",
       "product": "Acronis Acronis Backup",
       "type": "Acronis Backup Improper Authorization Vulnerability",
-      "cvss": 8.8,
-      "published": "2026-12-17",
+      "cvss": null,
+      "published": null,
       "exploit": true,
       "poc": "unk",
       "deadline": "2027-01-01",
@@ -232,8 +284,8 @@
       "cve": "CVE-2026-146857",
       "product": "Mitel MiCollab",
       "type": "Mitel MiCollab SQL Injection Vulnerability",
-      "cvss": 7.2,
-      "published": "2026-12-18",
+      "cvss": null,
+      "published": null,
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
@@ -289,7 +341,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-20",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
     },
@@ -302,7 +354,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-20",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
     },
@@ -315,7 +367,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-20",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
     },
@@ -331,76 +383,24 @@
       "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
-    },
-    {
-      "cve": "CVE-2022-26771",
-      "product": "Apple Multiple Products",
-      "type": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "cvss": 7.8,
-      "published": "2022-05-26",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
-    },
-    {
-      "cve": "CVE-2024-3157",
-      "product": "Google Chromium",
-      "type": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "cvss": 9.6,
-      "published": "2024-04-10",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-30",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
-    },
-    {
-      "cve": "CVE-2026-120017",
-      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
-      "type": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature V",
-      "cvss": 10.0,
-      "published": "2026-11-10",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
-    },
-    {
-      "cve": "CVE-2025-29927",
-      "product": "Vercel Next.js",
-      "type": "Vercel Next.js Improper Authorization Vulnerability",
-      "cvss": 9.1,
-      "published": "2025-03-21",
-      "exploit": true,
-      "poc": "unk",
-      "deadline": "2026-12-19",
-      "past": true,
-      "note": null,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
     }
   ],
   "actors": [
     {
       "name": "ShinyHunters",
       "type": "RaaS / Extorsion",
-      "desc": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "victims": "3 mention(s) récente(s) — dernier article : 22 Dec 2026",
+      "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
+      "victims": "2 mention(s) récente(s) — dernier article : 22 Dec 2026",
       "region": "Non précisé",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "src": "BleepingComputer"
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "src": "The Hacker News"
     }
   ],
   "threats": [
     {
       "title": "Activité soutenue de ShinyHunters",
-      "desc": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+      "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
     }
   ],
   "iocs": [
