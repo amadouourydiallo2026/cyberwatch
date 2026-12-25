@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-24T13:16:02Z",
+  "generated_at": "2026-12-25T13:03:41Z",
   "week_label": "S52 · 21 – 27 décembre 2026",
   "attacks": [
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "sector": "Non précisé",
+      "date": "25 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "sector": "Santé",
+      "date": "24 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "sector": "Énergie",
+      "date": "24 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "medium",
+      "desc": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "sector": "Non précisé",
+      "date": "24 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "critical",
+      "desc": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "src": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    },
     {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "sector": "Technologie",
@@ -81,46 +121,6 @@
       "desc": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
-    },
-    {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the …",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "sector": "Finance",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
     }
   ],
   "vulns": [
@@ -206,12 +206,12 @@
       "cve": "CVE-2026-152070",
       "product": "Acronis Acronis Backup",
       "type": "Acronis Backup Improper Authorization Vulnerability",
-      "cvss": null,
-      "published": null,
+      "cvss": 8.8,
+      "published": "2026-12-17",
       "exploit": true,
       "poc": "unk",
       "deadline": "2027-01-01",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
     },
@@ -224,7 +224,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2027-01-01",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
     },
@@ -237,7 +237,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
     },
@@ -250,7 +250,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
     },
@@ -263,7 +263,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
     },
@@ -276,7 +276,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
     },
@@ -284,12 +284,12 @@
       "cve": "CVE-2026-146857",
       "product": "Mitel MiCollab",
       "type": "Mitel MiCollab SQL Injection Vulnerability",
-      "cvss": null,
-      "published": null,
+      "cvss": 7.2,
+      "published": "2026-12-18",
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
     },
@@ -302,7 +302,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
     },
@@ -315,7 +315,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
     },
@@ -328,7 +328,7 @@
       "exploit": true,
       "poc": "unk",
       "deadline": "2026-12-21",
-      "past": false,
+      "past": true,
       "note": null,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
     },
@@ -394,6 +394,15 @@
       "region": "Non précisé",
       "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
       "src": "The Hacker News"
+    },
+    {
+      "name": "Lazarus",
+      "type": "APT / Espionnage",
+      "desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20…",
+      "victims": "1 mention(s) récente(s) — dernier article : 25 Dec 2026",
+      "region": "Non précisé",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "src": "The Hacker News"
     }
   ],
   "threats": [
@@ -401,158 +410,23 @@
       "title": "Activité soutenue de ShinyHunters",
       "desc": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
       "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    },
+    {
+      "title": "Activité soutenue de Lazarus",
+      "desc": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20…",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     }
   ],
   "iocs": [
     {
       "type": "url",
-      "value": "http://91.197.98.188:9047/download/http.exe",
+      "value": "http://138.124.79.202/d/cb143259d20c",
       "malware": "Unknown Loader",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
+      "confidence": 94,
+      "first_seen": "2026-12-25",
+      "related_cve": "CVE-2026-146888",
       "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2100312/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "998e132e59e1aab66ab86c403162f81f6196e9d8f3b6b7fdd51169b50af2a5ad",
-      "malware": "Unknown Loader",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2100313/"
-    },
-    {
-      "type": "url",
-      "value": "https://212.129.4.209/c2.ashx",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099891/"
-    },
-    {
-      "type": "ip:port",
-      "value": "146.88.26.87:80",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099892/"
-    },
-    {
-      "type": "url",
-      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=boot.ps1.txt",
-      "malware": "Unknown Loader",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099893/"
-    },
-    {
-      "type": "url",
-      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=p10t.ps1.txt",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099894/"
-    },
-    {
-      "type": "url",
-      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=p13_sys.ps1.txt",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099895/"
-    },
-    {
-      "type": "url",
-      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=wscan3.b64.txt",
-      "malware": "Unknown Loader",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099896/"
-    },
-    {
-      "type": "url",
-      "value": "https://212.129.4.209/c2.ashx?op=getbuild&name=c2node.ashx.txt",
-      "malware": "Unknown RAT",
-      "confidence": 100,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099897/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "68c712694b1f394cb2915e43977bb324b636d72a32705e42061a5f02d9fd6f5e",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-12-15",
-      "related_cve": "CVE-2026-140097",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2097501/"
-    },
-    {
-      "type": "sha256_hash",
-      "value": "99e2740d5b3ce0b2d3b72e624530c20a48343333288eee41fa0cdd830abfefd9",
-      "malware": "Unknown Loader",
-      "confidence": 100,
-      "first_seen": "2026-12-14",
-      "related_cve": "CVE-2026-105519",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2094756/"
-    },
-    {
-      "type": "ip:port",
-      "value": "77.239.124.16:29527",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142119",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2092917/"
-    },
-    {
-      "type": "domain",
-      "value": "centeroxx.duckdns.org",
-      "malware": "Unknown malware",
-      "confidence": 100,
-      "first_seen": "2026-12-13",
-      "related_cve": "CVE-2026-142119",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2092934/"
-    },
-    {
-      "type": "url",
-      "value": "http://94.183.208.26:443/a/",
-      "malware": "Unknown Stealer",
-      "confidence": 90,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-140097",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099563/"
-    },
-    {
-      "type": "url",
-      "value": "http://160.119.71.127/bins/win.exe",
-      "malware": "Unknown Loader",
-      "confidence": 90,
-      "first_seen": "2026-12-16",
-      "related_cve": "CVE-2026-142748",
-      "source": "ThreatFox",
-      "source_url": "https://threatfox.abuse.ch/ioc/2099561/"
+      "source_url": "https://threatfox.abuse.ch/ioc/2119042/"
     }
   ]
 }
