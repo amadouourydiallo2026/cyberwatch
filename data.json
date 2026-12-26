@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-12-25T13:03:41Z",
+  "generated_at": "2026-12-26T12:26:54Z",
   "week_label": "S52 · 21 – 27 décembre 2026",
   "attacks": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "sector": "Non précisé",
+      "date": "26 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "sector": "Non précisé",
+      "date": "25 Dec 2026",
+      "actor": "Non attribué",
+      "sev": "high",
+      "desc": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched…",
+      "src": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
     {
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "sector": "Non précisé",
@@ -101,26 +121,6 @@
       "desc": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
       "src": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…",
-      "src": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "sector": "Non précisé",
-      "date": "23 Dec 2026",
-      "actor": "Non attribué",
-      "sev": "high",
-      "desc": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "src": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
     }
   ],
   "vulns": [
@@ -418,6 +418,36 @@
     }
   ],
   "iocs": [
+    {
+      "type": "url",
+      "value": "http://138.124.79.202/d/cb0de9bddd0b",
+      "malware": "Unknown Loader",
+      "confidence": 94,
+      "first_seen": "2026-12-26",
+      "related_cve": "CVE-2026-146888",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2120808/"
+    },
+    {
+      "type": "url",
+      "value": "http://138.124.79.202/d/cb2048b9c3ca",
+      "malware": "Unknown Loader",
+      "confidence": 94,
+      "first_seen": "2026-12-26",
+      "related_cve": "CVE-2026-146888",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2120809/"
+    },
+    {
+      "type": "url",
+      "value": "http://138.124.79.202/d/cbc986dfb101",
+      "malware": "Unknown Loader",
+      "confidence": 94,
+      "first_seen": "2026-12-26",
+      "related_cve": "CVE-2026-146888",
+      "source": "ThreatFox",
+      "source_url": "https://threatfox.abuse.ch/ioc/2120811/"
+    },
     {
       "type": "url",
       "value": "http://138.124.79.202/d/cb143259d20c",
